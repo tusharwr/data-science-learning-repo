@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  jupyter:
+    build: .
+    container_name: data-science-lab
+    ports:
+      - "8888:8888"
+    volumes:
+      - .:/workspace
+      - jupyter_data:/root/.jupyter
+    environment:
+      - JUPYTER_ENABLE_LAB=yes
+    command: jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser --allow-root
+
+volumes:
+  jupyter_data:

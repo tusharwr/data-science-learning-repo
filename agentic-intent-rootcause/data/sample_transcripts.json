@@ -1,0 +1,40 @@
+{
+  "transcripts": [
+    {
+      "id": "12345",
+      "text": "Hi, I've been charged twice for my monthly subscription. I only signed up once last month, but I see two charges of $49.99 on my credit card. This is really frustrating because I've been a customer for 3 years. Can you please refund one of these charges?",
+      "metadata": {
+        "customer_id": "CUST001",
+        "call_date": "2024-01-15",
+        "duration_minutes": 5
+      }
+    },
+    {
+      "id": "12346",
+      "text": "My internet has been down for the past 2 days. I've tried restarting my router multiple times, but nothing works. I work from home and this is affecting my job. I need this fixed ASAP. This is the third time this has happened this month.",
+      "metadata": {
+        "customer_id": "CUST002",
+        "call_date": "2024-01-16",
+        "duration_minutes": 8
+      }
+    },
+    {
+      "id": "12347",
+      "text": "I'm calling to cancel my service. I've been trying to cancel online but the website keeps giving me errors. I've been a customer for 5 years but I'm switching to a competitor because your service has gotten too expensive.",
+      "metadata": {
+        "customer_id": "CUST003",
+        "call_date": "2024-01-17",
+        "duration_minutes": 3
+      }
+    },
+    {
+      "id": "12348",
+      "text": "I'm interested in upgrading my plan. I saw you have a new premium package with faster speeds. Can you tell me more about it and what the pricing would be?",
+      "metadata": {
+        "customer_id": "CUST004",
+        "call_date": "2024-01-18",
+        "duration_minutes": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# Core (most notebooks)
+pandas>=1.3.0
+numpy>=1.21.0
+scikit-learn>=1.0.0
+matplotlib>=3.4.0
+jupyter>=1.0.0
+scipy>=1.7.0
+
+# Deep learning (deep_learning folder)
+tensorflow>=2.10.0
+
+# Optional: seaborn for Titanic
+seaborn>=0.11.0
